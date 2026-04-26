@@ -4,3 +4,6 @@ sqlalchemy
 pymysql
 requests
 python-dotenv
+python-jose[cryptography]
+bcrypt
+python-multipart
